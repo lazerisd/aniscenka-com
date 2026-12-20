@@ -10,6 +10,7 @@
 
 ## Prices
 
+- Shopify store build: from €200. A simple store: theme, products, payments and shipping. Fixed price and deadline in writing before work starts.
 - Builds and improvements: Based on scope. You get a fixed price and deadline within 1 working day of your brief. Price agreed in writing before work starts.
 - Speed optimisation: from €250. 3 working days from the day I get access. If mobile load time (PageSpeed) isn't at least 20% faster, you don't pay.
 - Bug fixes: from €150. 1-3 working days from the day I get access. Problem list before work starts.
@@ -18,7 +19,7 @@
 ## FAQ
 
 ### How much does a new store cost?
-It depends on the scope. Describe what you need and you get a fixed price and a deadline in writing within 1 working day.
+A simple Shopify store starts from €200. Describe what you need and within 1 working day you get a fixed price and a deadline in writing. The Shopify subscription and a paid theme (if you want one) are billed separately.
 
 ### Who owns the site and the accounts?
 You do. Everything is built in your accounts, and I hand over all access when the work is done.
